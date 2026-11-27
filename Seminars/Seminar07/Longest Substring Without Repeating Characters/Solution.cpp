@@ -3,7 +3,7 @@ public:
     int lengthOfLongestSubstring(string s) {
         int n = s.length();
         int maxLength = 0;
-        set<char> charSet;
+        unordered_set<char> charSet;
         int beg = 0;
         
         for (int i = 0; i < n; i++) {
